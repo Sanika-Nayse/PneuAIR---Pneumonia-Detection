@@ -1,8 +1,8 @@
-# 🩺 PneuAI: Pneumonia Detection Using Deep Learning
+# 🩺 PneuAIR: Pneumonia Detection Using Deep Learning
 
 ## Overview
 
-PneuAI is a Deep Learning-based pneumonia detection system developed using chest X-ray images. The objective of this project is to automatically identify pneumonia cases from radiographic images and assist in early diagnosis.
+PneuAIR is a Deep Learning-based pneumonia detection system developed using chest X-ray images. The objective of this project is to automatically identify pneumonia cases from radiographic images and assist in early diagnosis.
 
 The project compares multiple deep learning architectures and evaluates their performance using standard medical image classification metrics.
 
